@@ -1,10 +1,10 @@
 witness-recorder-anchor-v1
-anchored_at_utc=2026-11-23T09:11:06Z
+anchored_at_utc=2026-11-30T09:11:17Z
 source_log=observations.jsonl
-entry_count=122
-head_seq=121
-head_ts_utc=2026-11-23T09:10:59Z
-head_entry_hash=48efdb127bd4afc56b553a5bd0efd7a50c6a519f9a0b23331e4a09bfaed5abfe
-prev_hash=27e1cd48b607ccaaef145f4756ed3fb1c53e0d69a609bd39f266c255837b9765
-log_sha256=47542c64ee7ec9ed32ef09cd268be606db19ce2bbfe50c42573c9d77b5e94aaa
-git_commit_message=Witness recorder anchor 20261123T091106Z: seq 121, 122 entries, head 48efdb127bd4
+entry_count=134
+head_seq=133
+head_ts_utc=2026-11-30T09:11:08Z
+head_entry_hash=fe66e36cc7873421cd51360f090e06e86fbda1086ab6d17439f8439e288c213d
+prev_hash=a38ee973f1916e48fd96d676e69a6c254ef0bdf2f9db2cebdd55ac405f4a625b
+log_sha256=608835562d4d66f080b47e1f3c940f7e03d6eebe9e73933fe7e8c4e2a2f5dcb4
+git_commit_message=Witness recorder anchor 20261130T091117Z: seq 133, 134 entries, head fe66e36cc787
