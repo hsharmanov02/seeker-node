@@ -1,0 +1,7 @@
+witness-recorder-ots-head-v1
+stamped_at_utc=2026-12-07T09:11:04Z
+source_log=observations.jsonl
+head_seq=134
+head_ts_utc=2026-12-07T09:10:55Z
+head_entry_hash=d54de7e86123669ac12f274dd407eaa7826984916b3d519f7081e3a8492939aa
+log_sha256=53a4825b2605f8e7fb06df37f81357ecb619c748abb6eab1373b34b0e39b3764
